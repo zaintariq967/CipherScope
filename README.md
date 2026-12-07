@@ -71,15 +71,13 @@ Uploaded files are **never executed**. Analysis is static only.
 
 ## 🖼️ Screenshots
 
-> Add your images to `docs/screenshots/` using the file names below.
-
 | Dashboard | Encryption Lab |
 |---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Encryption Lab](docs/screenshots/encryption.png) |
+| ![Dashboard](dashboard.png) | ![Encryption Lab](encryption-lab.png) |
 
 | Tamper / wrong password rejected | Reverse Engineering (entropy) |
 |---|---|
-| ![Rejected decryption](docs/screenshots/rejected.png) | ![Reverse Engineering](docs/screenshots/reverse-engineering.png) |
+| ![Rejected decryption](decryption.png) | ![Reverse Engineering](reverse-engineering.png) |
 
 ## 🔒 Security Design
 
