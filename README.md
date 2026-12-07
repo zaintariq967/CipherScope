@@ -252,6 +252,6 @@ No secrets are required. The SQLite history file is created at runtime and is **
 
 <div align="center">
 
-Built by **[Muhammad Zain Tariq]** · [LinkedIn](https://www.linkedin.com/in/mzaintariq967) · [GitHub](https://github.com/zaintariq967)
+Built by **Muhammad Zain Tariq** · [LinkedIn](https://www.linkedin.com/in/mzaintariq967) · [GitHub](https://github.com/zaintariq967)
 
 </div>
